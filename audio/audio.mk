@@ -26,7 +26,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_errand.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_errand.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_gentle.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_gentle.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_glazed.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_glazed.ogg \
-    $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_guitar_neon.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_guitar_neon.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_lightly.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_lightly.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_machine.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_machine.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_miniature.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_miniature.ogg \
@@ -38,6 +37,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_slowly.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_slowly.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_spatial.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_spatial.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_unfamiliar.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_unfamiliar.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/cincai-mobile_neon-silence.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/cincai-mobile_neon-silence.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/cincai-mobile_love-is-you.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/cincai-mobile_love-is-you.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/cincai-mobile_life-is-for-living.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/cincai-mobile_life-is-for-living.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/cincai-mobile_i-wanna-see-you-now.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/cincai-mobile_i-wanna-see-you-now.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_wink.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_wink.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_wubstep.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/plasma-mobile_wubstep.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_arp.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/plasma-mobile_arp.ogg \
@@ -59,3 +62,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_unfamiliar.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/plasma-mobile_unfamiliar.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_wink.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/plasma-mobile_wink.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_wubstep.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/plasma-mobile_wubstep.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/cincai-mobile_neon-silence.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/cincai-mobile_neon-silence.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/cincai-mobile_love-is-you.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/cincai-mobile_love-is-you.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/cincai-mobile_life-is-for-living.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/cincai-mobile_life-is-for-living.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/cincai-mobile_i-wanna-see-you-now.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/cincai-mobile_i-wanna-see-you-now.ogg \

@@ -5,7 +5,7 @@ $(call inherit-product, vendor/cincai/config/common.mk)
 $(call inherit-product-if-exists, frameworks/base/data/sounds/AudioTv.mk)
 
 # Inherit Lineage atv device tree
-$(call inherit-product, device/cincai/atv/lineage_atv.mk)
+$(call inherit-product, device/lineage/atv/lineage_atv.mk)
 
 # AOSP packages
 PRODUCT_PACKAGES += \
